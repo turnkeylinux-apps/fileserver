@@ -1,3 +1,27 @@
+turnkey-fileserver-19.1 (1) UNRELEASED; urgency=medium
+
+  * Prepare Fileserver for the shared Samba administrator and FTPS
+    first-boot fixes.
+
+ -- Liraz Siri <liraz@liraz.org>  Mon, 30 Nov 2026 13:48:30 +0800
+
+turnkey-fileserver-19.0.5 (1) turnkey; urgency=medium
+
+  * SSH allows up to six authentication attempts, leaving more room to retry a password when your client offers keys first.
+  * Updated Confconsole, first-boot setup and TKLBAM. Images with Webmin and Hub support also receive updated Hub and backup modules.
+
+ -- Liraz Siri <liraz@liraz.org>  Mon, 23 Nov 2026 19:38:47 +0800
+
+turnkey-fileserver-19.0.4 (1) turnkey; urgency=medium
+
+  * Obsolete kernels were removed from ISO and Hub images to save space.
+  * Commands such as sudo tklbam-backup work from a root shell.
+  * Webmin reads included SSH configuration files and saves changes to the effective file.
+  * Hub launches use SSH keys by default. You can enable password access during launch.
+  * Update TKLBAM to 1.5.7, preserving Docker-managed hosts files on restore.
+
+ -- Liraz Siri <liraz@liraz.org>  Fri, 20 Nov 2026 00:09:14 +0800
+
 turnkey-fileserver-19.0.3 (1) turnkey; urgency=medium
 
   * Highlights:
