@@ -1,5 +1,6 @@
 turnkey-fileserver-19.1.1 (1) turnkey; urgency=high
 
+  * Complete first-boot password setup for the Samba root account.
   * Generate a unique machine ID when a fresh installation starts, so
     independent installations keep distinct systemd and D-Bus identities.
   * Preserve the destination's machine identity when restoring older
