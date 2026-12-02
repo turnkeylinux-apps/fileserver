@@ -1,3 +1,12 @@
+turnkey-fileserver-19.1.1 (1) turnkey; urgency=high
+
+  * Generate a unique machine ID when a fresh installation starts, so
+    independent installations keep distinct systemd and D-Bus identities.
+  * Preserve the destination's machine identity when restoring older
+    backups with TKLBAM 1.5.11.
+
+ -- Liraz Siri <liraz@liraz.org>  Thu, 03 Dec 2026 04:04:15 +0800
+
 turnkey-fileserver-19.1 (1) turnkey; urgency=medium
 
   * Prepare Fileserver for the shared Samba administrator and FTPS
